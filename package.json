@@ -1,5 +1,5 @@
 {
-  "name": "frontapp-mcp-server",
+  "name": "@iflow-mcp/frontapp-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for Frontapp API integration",
   "type": "module",
